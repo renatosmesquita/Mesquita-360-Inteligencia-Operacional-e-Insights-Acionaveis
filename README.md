@@ -51,7 +51,7 @@ O pipeline cria `output/makro360_demo.db`, carrega os CSVs de `data/`, calcula i
 ## Estrutura
 
 ```text
-makro360_actionable_intelligence/
+mesquita360_actionable_intelligence/
 ├── data/                 # dados sintéticos
 ├── docs/                 # arquitetura, regras, operação e roadmap
 ├── sql/                  # DDL de referência para PostgreSQL
