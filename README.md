@@ -1,10 +1,10 @@
-# Makro 360 — Inteligência Operacional e Insights Acionáveis
+# Mesquita 360 — Inteligência Operacional e Insights Acionáveis
 
-> Projeto demonstrativo de portfólio. **Makro Engenharia é usada apenas como referência de cenário; os dados são fictícios e não representam informações reais da empresa.**
+> Projeto demonstrativo de portfólio. **Mesquits Engenharia é usada apenas como referência de cenário; os dados são fictícios e não representam informações reais da empresa.**
 
 ## Visão executiva
 
-O Makro 360 demonstra como evoluir de dashboards para uma plataforma que conecta dados operacionais e financeiros a **alertas, recomendações, responsáveis, prazos e fluxos de trabalho**.
+O Mesquita 360 demonstra como evoluir de dashboards para uma plataforma que conecta dados operacionais e financeiros a **alertas, recomendações, responsáveis, prazos e fluxos de trabalho**.
 
 O caso de uso inicial acompanha o ciclo:
 
