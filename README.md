@@ -107,3 +107,7 @@ Um contrato com margem projetada abaixo da meta pode gerar:
 - criar workflow de aprovação e acompanhamento de planos de ação.
 
 Consulte `docs/` antes de adaptar o projeto a um ambiente real.
+
+## Autor
+
+**Renato da Silva Mesquita** — Especialista em BI | Engenheiro de Dados | Arquiteto de Dados
