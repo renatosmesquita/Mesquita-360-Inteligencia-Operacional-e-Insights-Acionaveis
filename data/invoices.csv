@@ -1,0 +1,4 @@
+invoice_id,contract_id,period,invoice_value,status
+NF-001,CT-1001,2026-11,205000,ISSUED
+NF-002,CT-1002,2026-11,150000,ISSUED
+NF-003,CT-1003,2026-11,150000,ISSUED

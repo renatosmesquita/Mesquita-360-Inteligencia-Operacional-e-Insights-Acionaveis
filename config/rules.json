@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "description": "Limites fictícios para demonstração. Devem ser aprovados e calibrados pelo negócio.",
+  "rules": [
+    {
+      "id": "R001",
+      "name": "Margem projetada abaixo da meta",
+      "enabled": true,
+      "severity": "HIGH",
+      "metric": "margin_pct",
+      "operator": "lt_target_gap",
+      "threshold": 0.03,
+      "owner_area": "Gestão de Contratos",
+      "action": "Abrir análise de rentabilidade e plano de recuperação do contrato.",
+      "sla_business_days": 2
+    },
+    {
+      "id": "R002",
+      "name": "Produção sem medição correspondente",
+      "enabled": true,
+      "severity": "CRITICAL",
+      "metric": "unmeasured_production_value",
+      "operator": "gt",
+      "threshold": 10000,
+      "owner_area": "Medição",
+      "action": "Conciliar produção executada com boletins de medição e registrar divergências.",
+      "sla_business_days": 1
+    },
+    {
+      "id": "R003",
+      "name": "Glosa acima da tolerância",
+      "enabled": true,
+      "severity": "HIGH",
+      "metric": "glosa_pct",
+      "operator": "gt",
+      "threshold": 0.05,
+      "owner_area": "Faturamento",
+      "action": "Classificar motivo da glosa, reunir evidências e avaliar contestação com área responsável.",
+      "sla_business_days": 2
+    },
+    {
+      "id": "R004",
+      "name": "Medição aprovada ainda não faturada",
+      "enabled": true,
+      "severity": "MEDIUM",
+      "metric": "approved_not_invoiced_value",
+      "operator": "gt",
+      "threshold": 5000,
+      "owner_area": "Faturamento",
+      "action": "Verificar pendência de emissão da nota fiscal e impedimentos cadastrais/fiscais.",
+      "sla_business_days": 3
+    },
+    {
+      "id": "R005",
+      "name": "Recebimento vencido",
+      "enabled": true,
+      "severity": "HIGH",
+      "metric": "overdue_receivable_value",
+      "operator": "gt",
+      "threshold": 10000,
+      "owner_area": "Financeiro",
+      "action": "Validar status do título, contatar responsável pelo cliente e atualizar previsão de recebimento.",
+      "sla_business_days": 2
+    }
+  ]
+}

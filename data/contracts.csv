@@ -1,0 +1,4 @@
+contract_id,client,region,planned_revenue,target_margin_pct,start_date,end_date,status
+CT-1001,Cliente Alfa,CE,500000,0.20,2026-01-01,2026-12-31,ACTIVE
+CT-1002,Cliente Beta,PE,350000,0.18,2026-03-01,2026-12-31,ACTIVE
+CT-1003,Cliente Gama,BA,420000,0.22,2026-02-01,2026-12-31,ACTIVE

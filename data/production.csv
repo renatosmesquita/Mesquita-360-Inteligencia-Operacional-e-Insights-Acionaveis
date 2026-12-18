@@ -1,0 +1,4 @@
+production_id,contract_id,period,produced_value,production_cost
+PR-001,CT-1001,2026-11,260000,220000
+PR-002,CT-1002,2026-11,180000,140000
+PR-003,CT-1003,2026-11,200000,155000
