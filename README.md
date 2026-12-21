@@ -1,6 +1,6 @@
 # Mesquita 360 — Inteligência Operacional e Insights Acionáveis
 
-> Projeto demonstrativo de portfólio. **Mesquits Engenharia é usada apenas como referência de cenário; os dados são fictícios e não representam informações reais da empresa.**
+> Projeto demonstrativo de portfólio. **Mesquita Engenharia é usada apenas como referência de cenário; os dados são fictícios e não representam informações reais da empresa.**
 
 ## Visão executiva
 
